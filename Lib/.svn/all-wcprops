@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/Latale/!svn/ver/1237/trunk/Server/tags/Release-20090108/Lib
+END
+LTConnector.lib
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/Latale/!svn/ver/1237/trunk/Server/tags/Release-20090108/Lib/LTConnector.lib
+END
+vssver2.scc
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/Latale/!svn/ver/1237/trunk/Server/tags/Release-20090108/Lib/vssver2.scc
+END
+LTConnectorD.lib
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/Latale/!svn/ver/1237/trunk/Server/tags/Release-20090108/Lib/LTConnectorD.lib
+END
+NPGameLib.lib
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/Latale/!svn/ver/1237/trunk/Server/tags/Release-20090108/Lib/NPGameLib.lib
+END
+HtGECASrv.lib
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/Latale/!svn/ver/1237/trunk/Server/tags/Release-20090108/Lib/HtGECASrv.lib
+END
+CSAuth_MD.lib
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/Latale/!svn/ver/1237/trunk/Server/tags/Release-20090108/Lib/CSAuth_MD.lib
+END
+CSAuth_MT.lib
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/Latale/!svn/ver/1237/trunk/Server/tags/Release-20090108/Lib/CSAuth_MT.lib
+END
+fcmsdk.lib
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/Latale/!svn/ver/1237/trunk/Server/tags/Release-20090108/Lib/fcmsdk.lib
+END
+ggsrvlib25_Win32_MD.lib
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/Latale/!svn/ver/1237/trunk/Server/tags/Release-20090108/Lib/ggsrvlib25_Win32_MD.lib
+END

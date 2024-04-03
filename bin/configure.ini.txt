@@ -1,0 +1,282 @@
+;----------------------------------------------------------------------------------------------------
+; 각 서버들이 공통적으로 가질수있는 설정들
+
+; 일본에서 사용하던 인증서버인MWS를 위한 설정입니다. 현재(2007.12.05) 사용하지 않음. <정리필요>
+[Global]
+MW_Mode = 0
+MW_IP = 192.168.2.122
+MW_PORT = 10010
+
+;ID/PW 에 대한 길이 설정.  현재(2007.12.05) 사용하지 않음. <정리필요>
+LEN_ID = 12
+LEN_PW = 12
+MIN_LEN_ID = 2
+MIN_LEN_PW = 6
+
+; OSP인증
+[OSP]
+OSPMode = 0				; Local(0),Actoz(1),GamePot(2),Sanda(3),BuddyBuddy(4),OGP(6)
+ip = 10.20.40.38
+port = 5206				; KEYLOGIN + 인증
+
+; OSP빌링
+[OSPCashShop]
+MODE = 0				; disable(0), enable(1)
+IP = 10.20.40.38
+PORT = 5207
+
+; 로그 서버 연동
+[OSPEventLog]
+;TO_NULL(0),TO_OSP(1),TO_FILE(2),TO_TRACE(4)
+Logging = 1
+ip=192.168.110.77
+port=22001
+
+; OSP로그
+[OSPLog]
+;TO_NULL(0),TO_OSP(1),TO_FILE(2),TO_TRACE(4)
+Logging = 2
+ip = 10.20.40.19
+port = 12001
+Period = 600000		; 10분(기본값)
+
+;MSA와 연동하여 서버 상태 전송
+[Monster]
+Mode = 0				;연동(1), 2(연동 + SendLog + RecvLog)
+IP = 192.168.2.122
+PORT = 6769
+SendStatusPeriod = 10000
+
+; 각 서버에서 MGMTServer로 통계값 전송관련 정보 설정
+[ServerStatistics]
+Mode = 0				; 로컬(0), MServer로전송(1)
+SendPeriod = 10000			; 전송 주기
+; MGMT Server IP
+IP = 192.168.2.122			; 통계 수집 서버		
+Port = 10001				
+
+; 피로도 시스템(for SHANDA)
+[FDS]
+GameType = 39
+AreaCode = 1
+ServerCode = 1
+
+; 클라이언트와 연결되는 서버들(LS, LBS, GS, IDS, PS)의 접속상태확인 검사
+[KeepAlive]
+Mode = 0				; disable(0), enable(1)
+Timeout = 60000				; timeout 값이내에 클라이언트로부터 패킷 미수신시, 연결 종료됨
+
+; MS에 연결해야하는 서버들이 사용(LBS, GS, IDS, PS, BS)
+[MS]
+IP = 192.168.2.122
+Port = 10001
+
+;게임 서버(채널)에 공통적으로 적용할 설정
+[GS]
+CheckNProtectAuthAnswer = 0		; 0(disable), 1(enable)
+
+; 사용여부 검사후 <정리필요>
+;[Log]
+; 접속 정보 로깅
+;Connect = 1				; 0(no logging), 1(Logging)
+
+
+;----------------------------------------------------------------------------------------------------
+; IDC 영역 서버
+
+; *** 주의 : LS,MS,TS에서도 로딩하여 사용함.
+[LataleAS]
+WorldID = 0
+ServerID = 1
+LocalIP = 192.168.2.122
+PublicIP = 192.168.2.122
+port = 10020
+UDPPort4Monster = 10022
+; 패킷암호화(클라이언트와 연결되는 서버는 사용. 서버와연결되는 서버는 사용안함)
+Cipher_Mode = 0				;0(None),Simple(1),nProtect(2),SNDC(3)
+Cipher_UseEncryption = 0		;0(TRUE),1(TRUE)
+
+[LataleLoginServer]
+WorldID = 0
+ServerID = 2
+LocalIP = 192.168.2.122
+PublicIP = 192.168.2.122
+port = 10000
+TraceLevel = 1
+; 리소스 버전 체크 용도 (UPDATE.NFO 위치 지정)
+resourceDir = //belos/Resource/Client/
+;WorkerThreadCount = 10
+UDPPort4Monster = 10007
+;Peer의 접속 정보를 로깅함
+LogForConnect = 1
+;  쾌적 10% 미만
+;LoadStep1 = 0.10
+; 보통 : 10~75%
+;LoadStep2 = 0.75
+; 혼잡 : 75~95%   그이상은 초과로 표시됨
+;LoadStep3 = 0.95
+; 패킷암호화(클라이언트와 연결되는 서버는 사용. 서버와연결되는 서버는 사용안함)
+Cipher_Mode = 1				;0(None),Simple(1),nProtect(2),SNDC(3)
+Cipher_UseEncryption = 1		;0(TRUE),1(TRUE)
+
+; 지엠툴과 연결된 툴서버 설정
+[LataleToolServer]
+WorldID = 0
+ServerID = 3
+LocalIP = 192.168.2.122
+PublicIP = 192.168.2.122
+port = 9001
+TraceLevel = 1
+resourceDir = //belos/Resource/Client/
+UDPPort4Monster = 10009
+; 패킷암호화(클라이언트와 연결되는 서버는 사용. 서버와연결되는 서버는 사용안함)
+Cipher_Mode = 0				;0(None),Simple(1),nProtect(2),SNDC(3)
+Cipher_UseEncryption = 0		;0(TRUE),1(TRUE)
+
+
+;----------------------------------------------------------------------------------------------------
+; World 영역 서버
+
+[LataleMgmtServer]
+WorldID = 8
+ServerID = 81
+LocalIP = 192.168.2.122
+PublicIP = 192.168.2.122
+port = 10081
+resourceDir = //belos/Resource/Client/
+TraceLevel = 1
+UDPPort4Monster = 10009
+;MGMT 서버에서 중복 로긴를 걸러낼지 설정 : 0(bypass to OSP) 1(OnlineUserList를 이용하여 중복 로긴 확인)
+CheckDuplication = 1
+; 초단위. 로그아웃 후 해당 시간동안 재로긴 블럭됨. 채널이동등을 위해서 클라이언트가 나갔다가 들어오기를 기다리는 시간.
+DelayForRelogin = 30
+;각 서버 상태 정보 로깅 모드 : 0(ignore(default)) 1(WriteFile) 2(DebugPrint) 3(dbLog)
+StatLogMode = 1
+; 패킷암호화(클라이언트와 연결되는 서버는 사용. 서버와연결되는 서버는 사용안함)
+Cipher_Mode = 0				;0(None),Simple(1),nProtect(2),SNDC(3)
+Cipher_UseEncryption = 0		;0(TRUE),1(TRUE)
+
+; *** 주의 : GS, IDS, PS에서도 로딩하여 사용함.
+[LataleBayServer]
+WorldID = 8
+ServerID = 82
+LocalIP = 192.168.2.122
+PublicIP = 192.168.2.122
+port = 10082
+resourceDir=//belos/Resource/Client/
+;UDPPort4Monster = 10022
+
+; *** 주의 : GS, IDS, PS에서도 로딩하여 사용함.
+[LataleRoomServer]
+WorldID = 8
+ServerID = 83
+LocalIP = 192.168.2.122
+PublicIP = 192.168.2.122
+port = 10083
+;UDPPort4Monster = 10032
+
+
+[LataleLobbyServer]
+WorldID = 8
+ServerID = 800
+LocalIP = 192.168.2.122
+PublicIP = 192.168.2.122
+port = 10002
+resourceDir = //belos/Resource/Client/
+UDPPort4Monster = 10800
+; 패킷암호화(클라이언트와 연결되는 서버는 사용. 서버와연결되는 서버는 사용안함)
+Cipher_Mode = 1				;0(None),Simple(1),nProtect(2),SNDC(3)
+Cipher_UseEncryption = 1		;0(TRUE),1(TRUE)
+
+[LataleGameServer_801]
+WorldID = 8
+ServerID = 801
+LocalIP = 192.168.2.122
+PublicIP = 192.168.2.122
+port = 10003
+resourceDir = //belos/Resource/Client/
+StageFileName = Data/BGFormat/StageNew.stg
+TraceLevel = 1
+UDPPort4Monster = 10006
+; 최대 수용 인원 설정. 기본(500)
+MaxClientCounts = 500
+DefaultIOContextCounts = 10000
+;Debug용으로 MOB의 생성 수를 제한함
+MaxMOB_forDebug = 0			;0(무제한), >0(제한값)
+; 패킷암호화(클라이언트와 연결되는 서버는 사용. 서버와연결되는 서버는 사용안함)
+Cipher_Mode = 1				;0(None),Simple(1),nProtect(2),SNDC(3)
+Cipher_UseEncryption = 1		;0(TRUE),1(TRUE)
+; 2000~2500 (CN), 1000(JP)
+SendPacketQueue_Len = 2000
+; 친구 상태 정보 갱신 주기 : Default Value = 10초
+RefreshPeriod_FrieldStatus = 10
+;0(Field Server,default),1(Indun Server),2(PvP Server)
+GSType = 0
+;보안툴 검사모드 설정 : 0(None), 1(XTrap), 2(nProtect)
+SecurityMode = 0
+;보안툴 검사데이터 경로
+SecurityPath = //belos/Resource/Client/SecurityData/
+
+
+; 인던 서버는 51부터 80까지 차례대로 지정 할 것
+[LataleGameServer_851]
+WorldID = 8
+ServerID = 851
+LocalIP = 192.168.2.122
+PublicIP = 192.168.2.122
+port = 10004
+resourceDir = //belos/Resource/Client/
+StageFileName = Data/BGFormat/StageNew.stg
+TraceLevel = 1
+UDPPort4Monster = 10007
+; 최대 수용 인원 설정. 기본(500)
+MaxClientCounts = 500
+DefaultIOContextCounts = 10000
+;Debug용으로 MOB의 생성 수를 제한함
+MaxMOB_forDebug = 0			;0(무제한), >0(제한값)
+; 패킷암호화(클라이언트와 연결되는 서버는 사용. 서버와연결되는 서버는 사용안함)
+Cipher_Mode = 1				;0(None),Simple(1),nProtect(2),SNDC(3)
+Cipher_UseEncryption = 1		;0(TRUE),1(TRUE)
+; 2000~2500 (CN), 1000(JP)
+SendPacketQueue_Len = 2000
+; 친구 상태 정보 갱신 주기 : Default Value = 10초
+RefreshPeriod_FrieldStatus = 10
+;0(Field Server,default),1(Indun Server),2(PvP Server)
+GSType = 1
+;보안툴 검사모드 설정 : 0(None), 1(XTrap), 2(nProtect)
+SecurityMode = 0
+;보안툴 검사데이터 경로
+SecurityPath = //belos/Resource/Client/SecurityData/
+
+
+; 인던 서버는 81부터 차례대로 지정 할 것
+[LataleGameServer_881]
+WorldID = 8
+ServerID = 881
+LocalIP = 192.168.2.122
+PublicIP = 192.168.2.122
+port = 10005
+resourceDir = //belos/Resource/Client/
+StageFileName = Data/BGFormat/StageNew.stg
+TraceLevel = 1
+UDPPort4Monster = 10008
+; 최대 수용 인원 설정. 기본(500)
+MaxClientCounts = 800
+DefaultIOContextCounts = 10000
+;Debug용으로 MOB의 생성 수를 제한함
+MaxMOB_forDebug = 0			;0(무제한), >0(제한값)
+; 패킷암호화(클라이언트와 연결되는 서버는 사용. 서버와연결되는 서버는 사용안함)
+Cipher_Mode = 1				;0(None),Simple(1),nProtect(2),SNDC(3)
+Cipher_UseEncryption = 1		;0(TRUE),1(TRUE)
+; 2000~2500 (CN), 1000(JP)
+SendPacketQueue_Len = 2000
+; 친구 상태 정보 갱신 주기 : Default Value = 10초
+RefreshPeriod_FrieldStatus = 10
+;0(Field Server,default),1(Indun Server),2(PvP Server)
+GSType = 2
+;보안툴 검사모드 설정 : 0(None), 1(XTrap), 2(nProtect)
+SecurityMode = 0
+;보안툴 검사데이터 경로
+SecurityPath = //belos/Resource/Client/SecurityData/
+
+

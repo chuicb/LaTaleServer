@@ -1,0 +1,102 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LataleCipher", "LataleCipher.vcproj", "{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "test_Cipher", "test_Cipher\test_Cipher.vcproj", "{92E85B75-3D8B-448E-8CE6-21FE37C318C2}"
+	ProjectSection(ProjectDependencies) = postProject
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F} = {DB530191-EC12-4F3C-AECB-E5304DA47E4F}
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69} = {73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LataleCipherLib", "..\LataleCipherLib\LataleCipherLib.vcproj", "{DB530191-EC12-4F3C-AECB-E5304DA47E4F}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SourceCodeControl) = preSolution
+		SccNumberOfProjects = 4
+		SccProjectName0 = \u0022$/LataleServer/LataleServer\u0022,\u0020IPBAAAAA
+		SccLocalPath0 = ..
+		SccProvider0 = MSSCCI:Microsoft\u0020Visual\u0020SourceSafe
+		CanCheckoutShared = false
+		SccProjectFilePathRelativizedFromConnection0 = LataleCipher\\
+		SolutionUniqueID = {D806CF18-162A-460C-B4A9-12FCD1802FEF}
+		SccProjectUniqueName1 = LataleCipher.vcproj
+		SccLocalPath1 = ..
+		CanCheckoutShared = false
+		SccProjectFilePathRelativizedFromConnection1 = LataleCipher\\
+		SccProjectUniqueName2 = test_Cipher\\test_Cipher.vcproj
+		SccLocalPath2 = ..
+		CanCheckoutShared = false
+		SccProjectFilePathRelativizedFromConnection2 = LataleCipher\\test_Cipher\\
+		SccProjectUniqueName3 = ..\\LataleCipherLib\\LataleCipherLib.vcproj
+		SccLocalPath3 = ..
+		CanCheckoutShared = false
+		SccProjectFilePathRelativizedFromConnection3 = LataleCipherLib\\
+	EndGlobalSection
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Debug_nProtect = Debug_nProtect
+		Debug_Simple = Debug_Simple
+		Debug_SNDC = Debug_SNDC
+		Release = Release
+		release_nProtect = release_nProtect
+		release_Simple = release_Simple
+		Release_SNDC = Release_SNDC
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.Debug.ActiveCfg = Debug|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.Debug.Build.0 = Debug|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.Debug_nProtect.ActiveCfg = Debug_nProtect|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.Debug_nProtect.Build.0 = Debug_nProtect|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.Debug_Simple.ActiveCfg = Debug_Simple|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.Debug_Simple.Build.0 = Debug_Simple|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.Debug_SNDC.ActiveCfg = Debug_SNDC|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.Debug_SNDC.Build.0 = Debug_SNDC|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.Release.ActiveCfg = Release|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.Release.Build.0 = Release|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.release_nProtect.ActiveCfg = release_nProtect|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.release_nProtect.Build.0 = release_nProtect|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.release_Simple.ActiveCfg = Release_Simple|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.release_Simple.Build.0 = Release_Simple|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.Release_SNDC.ActiveCfg = Release_SNDC|Win32
+		{73F1CBDE-919C-43CE-93B9-0CFF4CC6ED69}.Release_SNDC.Build.0 = Release_SNDC|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.Debug.ActiveCfg = Debug|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.Debug.Build.0 = Debug|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.Debug_nProtect.ActiveCfg = Debug|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.Debug_nProtect.Build.0 = Debug|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.Debug_Simple.ActiveCfg = Debug|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.Debug_Simple.Build.0 = Debug|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.Debug_SNDC.ActiveCfg = Debug|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.Debug_SNDC.Build.0 = Debug|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.Release.ActiveCfg = Release|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.Release.Build.0 = Release|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.release_nProtect.ActiveCfg = Release|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.release_nProtect.Build.0 = Release|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.release_Simple.ActiveCfg = Release|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.release_Simple.Build.0 = Release|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.Release_SNDC.ActiveCfg = Release|Win32
+		{92E85B75-3D8B-448E-8CE6-21FE37C318C2}.Release_SNDC.Build.0 = Release|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.Debug.ActiveCfg = Debug|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.Debug.Build.0 = Debug|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.Debug_nProtect.ActiveCfg = Debug_nProtect|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.Debug_nProtect.Build.0 = Debug_nProtect|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.Debug_Simple.ActiveCfg = Debug_Simple|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.Debug_Simple.Build.0 = Debug_Simple|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.Debug_SNDC.ActiveCfg = Debug_SNDC|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.Debug_SNDC.Build.0 = Debug_SNDC|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.Release.ActiveCfg = Release|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.Release.Build.0 = Release|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.release_nProtect.ActiveCfg = Release_nProtect|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.release_nProtect.Build.0 = Release_nProtect|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.release_Simple.ActiveCfg = release_Simple|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.release_Simple.Build.0 = release_Simple|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.Release_SNDC.ActiveCfg = Release_SNDC|Win32
+		{DB530191-EC12-4F3C-AECB-E5304DA47E4F}.Release_SNDC.Build.0 = Release_SNDC|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

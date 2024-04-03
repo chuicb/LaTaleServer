@@ -1,0 +1,9 @@
+SCC = This is a Source Code Control file
+
+[Tool_UpdateItemAndMapInfo.sln]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/tool/Tool_UpdateItemAndMapInfo", YWZAAAAA
+
+[Tool_UpdateItemAndMapInfo.vcproj]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/tool/Tool_UpdateItemAndMapInfo", YWZAAAAA

@@ -1,0 +1,23 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "test_NonpagedPool", "test_NonpagedPool.vcproj", "{8F68946E-8E17-4D51-8A4E-367CE0DFF0EB}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectDependencies) = postSolution
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{8F68946E-8E17-4D51-8A4E-367CE0DFF0EB}.Debug.ActiveCfg = Debug|Win32
+		{8F68946E-8E17-4D51-8A4E-367CE0DFF0EB}.Debug.Build.0 = Debug|Win32
+		{8F68946E-8E17-4D51-8A4E-367CE0DFF0EB}.Release.ActiveCfg = Release|Win32
+		{8F68946E-8E17-4D51-8A4E-367CE0DFF0EB}.Release.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

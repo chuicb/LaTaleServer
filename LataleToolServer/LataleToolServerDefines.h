@@ -1,0 +1,3 @@
+// LataleToolServerDefines.h
+
+#pragma once

@@ -1,0 +1,51 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LataleFDSLib", "LataleFDSLib.vcproj", "{4AF444BE-7F17-4FDE-A4B9-B23FEAF81D9F}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "test_LFDS", "test_LFDS\test_LFDS.vcproj", "{30F58257-67DB-43AD-B422-AD728E723409}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SourceCodeControl) = preSolution
+		SccNumberOfProjects = 3
+		SccLocalPath0 = .
+		CanCheckoutShared = false
+		SolutionUniqueID = {32D12D7C-6536-47BE-8864-62EB82CF9EA1}
+		SccProjectUniqueName1 = LataleFDSLib.vcproj
+		SccProjectName1 = \u0022$/LataleServer/LataleServer/LataleFDSLib\u0022,\u0020LHOAAAAA
+		SccLocalPath1 = .
+		CanCheckoutShared = false
+		SccProjectUniqueName2 = test_LFDS\\test_LFDS.vcproj
+		SccProjectName2 = \u0022$/LataleServer/LataleServer/LataleFDSLib\u0022,\u0020LHOAAAAA
+		SccLocalPath2 = .
+		CanCheckoutShared = false
+		SccProjectFilePathRelativizedFromConnection2 = test_LFDS\\
+	EndGlobalSection
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+		Release_Shanda = Release_Shanda
+	EndGlobalSection
+	GlobalSection(ProjectDependencies) = postSolution
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{4AF444BE-7F17-4FDE-A4B9-B23FEAF81D9F}.Debug.ActiveCfg = Debug|Win32
+		{4AF444BE-7F17-4FDE-A4B9-B23FEAF81D9F}.Debug.Build.0 = Debug|Win32
+		{4AF444BE-7F17-4FDE-A4B9-B23FEAF81D9F}.Release.ActiveCfg = Release|Win32
+		{4AF444BE-7F17-4FDE-A4B9-B23FEAF81D9F}.Release.Build.0 = Release|Win32
+		{4AF444BE-7F17-4FDE-A4B9-B23FEAF81D9F}.Release_Shanda.ActiveCfg = Release_Shanda|Win32
+		{4AF444BE-7F17-4FDE-A4B9-B23FEAF81D9F}.Release_Shanda.Build.0 = Release_Shanda|Win32
+		{30F58257-67DB-43AD-B422-AD728E723409}.Debug.ActiveCfg = Debug|Win32
+		{30F58257-67DB-43AD-B422-AD728E723409}.Debug.Build.0 = Debug|Win32
+		{30F58257-67DB-43AD-B422-AD728E723409}.Release.ActiveCfg = Release|Win32
+		{30F58257-67DB-43AD-B422-AD728E723409}.Release.Build.0 = Release|Win32
+		{30F58257-67DB-43AD-B422-AD728E723409}.Release_Shanda.ActiveCfg = Release|Win32
+		{30F58257-67DB-43AD-B422-AD728E723409}.Release_Shanda.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

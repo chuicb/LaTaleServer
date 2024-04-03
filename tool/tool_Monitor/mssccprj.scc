@@ -1,0 +1,9 @@
+SCC = This is a Source Code Control file
+
+[tool_Monitor.sln]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/tool/tool_Monitor", QTZAAAAA
+
+[tool_Monitor.vcproj]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/tool/tool_Monitor", QTZAAAAA

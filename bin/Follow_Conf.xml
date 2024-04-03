@@ -1,0 +1,5 @@
+<config>
+    <forbid stagid="16"  mapgroupid="4"/>
+    <forbid stagid="16"  mapgroupid="5"/>
+    <forbid stagid="16"  mapgroupid="6"/>
+</config>

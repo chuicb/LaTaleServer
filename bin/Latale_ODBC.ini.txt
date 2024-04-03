@@ -1,0 +1,19 @@
+;Latale_ODBC.ini
+
+[AccountDB]
+IP = 192.168.1.116
+ID = userLatale_dbAccount
+PW = clqxms
+
+;IP = 10.20.40.30
+;ID = userLatale
+;PW = fkxpdlfakstp
+
+[GameDB]
+IP = 192.168.1.116
+ID = userLatale
+PW = clqxms
+
+;IP = 10.20.40.40
+;ID = userLatale
+;PW = fkxpdlfakstp

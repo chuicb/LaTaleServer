@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Tool_Notice", "Tool_Notice\Tool_Notice.vcproj", "{411FEB74-EE1E-4AD1-9CE1-B7B4BEB238D1}"
+EndProject
+Global
+	GlobalSection(SourceCodeControl) = preSolution
+		SccNumberOfProjects = 2
+		SccLocalPath0 = .
+		CanCheckoutShared = false
+		SccProjectUniqueName1 = Tool_Notice\\Tool_Notice.vcproj
+		SccProjectName1 = \u0022$/LataleServer/LataleServer\u0022,\u0020PHXAAAAA
+		SccLocalPath1 = ..\\..
+		CanCheckoutShared = false
+		SccProjectFilePathRelativizedFromConnection1 = tool\\Tool_Notice\\Tool_Notice\\
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{411FEB74-EE1E-4AD1-9CE1-B7B4BEB238D1}.Debug|Win32.ActiveCfg = Debug|Win32
+		{411FEB74-EE1E-4AD1-9CE1-B7B4BEB238D1}.Debug|Win32.Build.0 = Debug|Win32
+		{411FEB74-EE1E-4AD1-9CE1-B7B4BEB238D1}.Release|Win32.ActiveCfg = Release|Win32
+		{411FEB74-EE1E-4AD1-9CE1-B7B4BEB238D1}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

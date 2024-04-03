@@ -1,0 +1,9 @@
+// LataleLoginServerDefines.h
+
+#pragma once
+
+// 0 (normal), 1(TestServer), ...
+enum SERVEROPTION{SERVEROPTION_DEFAULT,SERVEROPTION_TESTSVR,MAX_SERVEROPTION};
+
+#define BASE_WORLDID_FOR_TESTSVR	99
+#define IS_TESTWORLD(WID)			(WID >= BASE_WORLDID_FOR_TESTSVR)

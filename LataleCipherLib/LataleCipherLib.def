@@ -1,0 +1,18 @@
+LIBRARY      LataleCipherLib
+
+DESCRIPTION  'Cipher Library for Latale'
+
+EXPORTS
+			Cipher_Init
+			Cipher_Exit
+
+			Cipher_SetKey
+			Cipher_GetMode
+			Cipher_SetInfo
+
+			Cipher_Encrypt
+			Cipher_Decrypt
+			
+			Cipher_SetClientDynCode
+			
+			

@@ -1,0 +1,9 @@
+SCC = This is a Source Code Control file
+
+[test_PacketEncypt_S.sln]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/test/test_PacketEncrypt_S", CSZAAAAA
+
+[test_PacketEncypt_S.vcproj]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/test/test_PacketEncrypt_S", CSZAAAAA

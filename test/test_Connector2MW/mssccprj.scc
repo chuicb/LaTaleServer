@@ -1,0 +1,9 @@
+SCC = This is a Source Code Control file
+
+[test_Connector2MW.sln]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/test/test_Connector2MW", EPZAAAAA
+
+[test_Connector2MW.vcproj]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/test/test_Connector2MW", EPZAAAAA

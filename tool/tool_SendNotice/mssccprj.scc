@@ -1,0 +1,9 @@
+SCC = This is a Source Code Control file
+
+[tool_SendNotice.sln]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/tool/tool_SendNotice", OVZAAAAA
+
+[tool_SendNotice.vcproj]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/tool/tool_SendNotice", OVZAAAAA

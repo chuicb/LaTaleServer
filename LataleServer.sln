@@ -1,0 +1,57 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LataleGameServer", "LataleGameServer\LataleGameServer.vcproj", "{0C99734F-8E8E-474D-878B-F68CA4F9E7A7}"
+	ProjectSection(ProjectDependencies) = postProject
+		{E59C711C-2A9E-44E4-94EC-3F7ADEE38AE6} = {E59C711C-2A9E-44E4-94EC-3F7ADEE38AE6}
+		{2386AF35-8DE4-4059-9128-723B42D149A2} = {2386AF35-8DE4-4059-9128-723B42D149A2}
+		{DE4273BB-EE5A-446A-8804-55EDB2AC628B} = {DE4273BB-EE5A-446A-8804-55EDB2AC628B}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LataleMapLoader", "LataleMapLoader\LataleMapLoader.vcproj", "{2386AF35-8DE4-4059-9128-723B42D149A2}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LataleBattleSystem", "LataleBattleSystem\LataleBattleSystem.vcproj", "{E59C711C-2A9E-44E4-94EC-3F7ADEE38AE6}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LataleCheatSystem", "LataleCheatSystem\LataleCheatSystem.vcproj", "{DE4273BB-EE5A-446A-8804-55EDB2AC628B}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+		Release_AtzChecker_ON = Release_AtzChecker_ON
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{0C99734F-8E8E-474D-878B-F68CA4F9E7A7}.Debug.ActiveCfg = Debug|Win32
+		{0C99734F-8E8E-474D-878B-F68CA4F9E7A7}.Debug.Build.0 = Debug|Win32
+		{0C99734F-8E8E-474D-878B-F68CA4F9E7A7}.Release.ActiveCfg = Release|Win32
+		{0C99734F-8E8E-474D-878B-F68CA4F9E7A7}.Release.Build.0 = Release|Win32
+		{0C99734F-8E8E-474D-878B-F68CA4F9E7A7}.Release_AtzChecker_ON.ActiveCfg = Release_AtzChecker_ON|Win32
+		{0C99734F-8E8E-474D-878B-F68CA4F9E7A7}.Release_AtzChecker_ON.Build.0 = Release_AtzChecker_ON|Win32
+		{2386AF35-8DE4-4059-9128-723B42D149A2}.Debug.ActiveCfg = Debug|Win32
+		{2386AF35-8DE4-4059-9128-723B42D149A2}.Debug.Build.0 = Debug|Win32
+		{2386AF35-8DE4-4059-9128-723B42D149A2}.Release.ActiveCfg = Release|Win32
+		{2386AF35-8DE4-4059-9128-723B42D149A2}.Release.Build.0 = Release|Win32
+		{2386AF35-8DE4-4059-9128-723B42D149A2}.Release_AtzChecker_ON.ActiveCfg = Release|Win32
+		{2386AF35-8DE4-4059-9128-723B42D149A2}.Release_AtzChecker_ON.Build.0 = Release|Win32
+		{E59C711C-2A9E-44E4-94EC-3F7ADEE38AE6}.Debug.ActiveCfg = Debug|Win32
+		{E59C711C-2A9E-44E4-94EC-3F7ADEE38AE6}.Debug.Build.0 = Debug|Win32
+		{E59C711C-2A9E-44E4-94EC-3F7ADEE38AE6}.Release.ActiveCfg = Release|Win32
+		{E59C711C-2A9E-44E4-94EC-3F7ADEE38AE6}.Release.Build.0 = Release|Win32
+		{E59C711C-2A9E-44E4-94EC-3F7ADEE38AE6}.Release_AtzChecker_ON.ActiveCfg = Release|Win32
+		{E59C711C-2A9E-44E4-94EC-3F7ADEE38AE6}.Release_AtzChecker_ON.Build.0 = Release|Win32
+		{DE4273BB-EE5A-446A-8804-55EDB2AC628B}.Debug.ActiveCfg = Debug|Win32
+		{DE4273BB-EE5A-446A-8804-55EDB2AC628B}.Debug.Build.0 = Debug|Win32
+		{DE4273BB-EE5A-446A-8804-55EDB2AC628B}.Release.ActiveCfg = Release|Win32
+		{DE4273BB-EE5A-446A-8804-55EDB2AC628B}.Release.Build.0 = Release|Win32
+		{DE4273BB-EE5A-446A-8804-55EDB2AC628B}.Release_AtzChecker_ON.ActiveCfg = Release|Win32
+		{DE4273BB-EE5A-446A-8804-55EDB2AC628B}.Release_AtzChecker_ON.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

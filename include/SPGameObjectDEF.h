@@ -1,0 +1,564 @@
+// Copyright (C) metalgeni
+//***************************************************************************
+// System Name : SPGameObjectDEF.h
+// Comment     : 
+// Creation    : metalgeni 2004-08-23 ¿ÀÈÄ 2:56:36
+//***************************************************************************
+
+
+#pragma once 
+
+
+typedef enum _BG_ID {
+	BG_ID_LAYER_NULL		= 0x0000,				// for internal process
+	BG_ID_LAYER_HEADER		= 0x0001,
+
+	BG_ID_LAYER_BACKGROUND0	= 0x0010,				// effected by layer4(terrain) only.
+	BG_ID_LAYER_BACKGROUND1	= 0x0011,
+	BG_ID_LAYER_BACKGROUND2	= 0x0012,
+	BG_ID_LAYER_BACKGROUND3	= 0x0013,				// end of background layer
+
+	BG_ID_LAYER_TERRAIN0	= 0x0020,					
+	BG_ID_LAYER_TERRAIN1	= 0x0021,
+	BG_ID_LAYER_TERRAIN2	= 0x0022,				// end of terrain layer
+
+	BG_ID_LAYER_FOREGROUND0	= 0x0030,					
+	BG_ID_LAYER_FOREGROUND1	= 0x0031,
+	BG_ID_LAYER_FOREGROUND2	= 0x0032,
+	BG_ID_LAYER_FOREGROUND3	= 0x0033,				// end of foreground
+} BG_ID ;
+
+// ÇÏ´Ü¿¡ Ä«Å×°í¸®º°·Î Ãß°¡
+// 
+typedef enum CLASS_ID {
+	// process. 
+	CLASS_ID_NULL				= 0x0000,
+	CLASS_ID_INVALID			= 0x0000,
+	CLASS_ID_MOUSECURSOR		= 0x0001,
+	CLASS_ID_ITEM				= 0x10020001,
+
+	CLASS_ID_WINDOW				= 0x20000000,
+
+	// object need manager
+	CLASS_ID_GOB_FIRST			= 0x30000000,
+
+	CLASS_ID_AVATAR				= 0x30100001,
+	CLASS_ID_MOB_FIRST			= 0x30479E80,		// 810,000,000
+	CLASS_ID_MOB_LAST			= 0x3056E0C0,		// 811,000,000
+
+	CLASS_ID_MAPEVENT_FIRST		= 0x30662300,		// 812,000,000
+	CLASS_ID_MAPEVENT_LAST		= 0x30756540,		// 813,000,000
+
+	CLASS_ID_LOOTING_BAG		= 0x3084A780,		// 814,000,000
+	
+	CLASS_ID_CHATROOM_OBJECT	= 0x30A32C00,		// 816,000,000
+
+	///add by chenhao 08.9.1
+	CLASS_ID_MSGBOARD_OBJECT	= 0x30C1B080,		// 818,000,000
+
+	//	ÎÂÊ¤Ãû 2008£­11£­4 ³èÎïÉÌµê
+	CLASS_ID_PET_SHOP_OBJECT	= 0x30D0F2C0,		// 819,000,000
+
+	CLASS_ID_GOB_LAST			= 0x40000000,	
+
+} CLASS_ID;
+
+typedef unsigned int		INSTANCE_ID;
+typedef	unsigned __int64	GU_ID;
+
+GU_ID	GetGlobalID	(CLASS_ID ClassID, INSTANCE_ID InstanceID );
+void	GetLocalID	(GU_ID guid, CLASS_ID& ClassID, INSTANCE_ID& InstanceID);
+
+INSTANCE_ID GetGUID2InstanceID	(GU_ID guid);
+CLASS_ID	GetGUID2ClassID		(GU_ID guid);
+
+// MonsterID Identify
+void SetMOBIdentify(unsigned int uiClassID, unsigned int& uiID, unsigned int& uiKind);
+void SetMOBIdentify(const char* pszName, unsigned int& uiID, unsigned int& uiKind);
+unsigned int GetMOBClassIDConvert(unsigned int uiID, unsigned int uiKind);
+const char* GetMOBFileName(unsigned int uiClassID);
+
+// NPCID Identify
+void SetNPCIdentify(const char* pszName, unsigned int& uiID, unsigned int& uiKind);
+const char* GetNPCFileName(unsigned int uiClassID);
+
+
+#define _CLASS_CHANGE_VER			256				//ÀüÁ÷°ü·Ã ÇÃ·¡±×
+
+
+// Character Key Identify
+unsigned int GetGOBSeqKey(unsigned int iItemID, unsigned int iSeqIndex, unsigned char iClassType = 0);
+
+void SetMOBLayerIdentify(const char* pszName, unsigned int& uiID, unsigned int& uiKind);
+const char* GetMOBLayerFileName(unsigned int uiClassID);
+
+typedef enum SPGM {
+	SPGM_NULL					= 0,
+
+	SPGM_INIT					= 0x00001010,
+	SPGM_PURGEALL				= 0x00001020,
+
+	SPGM_ADDGAMEOBJ				= 0x01001010,
+	SPGM_DELGAMEOBJ				= 0x01001020,
+	SPGM_SETLOCALPLAYER			= 0x01001030,
+
+	//SUG Loggin					
+
+	SPGM_SUG_LOGGIN_BEGIN		= 0x02000000, 									
+
+	SPGM_VERSION_SC_CHECK		= 0x02000009, 									
+	SPGM_AUTH_SC_LOGIN			= 0x02000010, 									
+
+
+
+
+	SPGM_WORLD_SC_GETLIST		= 0x02000011, 	
+	SPGM_WORLD_SC_SELECT		= 0x02000012, 
+	SPGM_WORLD_SC_CHANNELSTATUS	= 0x02000013, 
+	SPGM_CHANNEL_SC_SELECT		= 0x02000014, 
+	SPGM_WORLD_SC_ENTER			= 0x02000015, 
+
+
+
+	SPGM_CHAR_SC_SELECT			= 0x02002020,
+	SPGM_CHAR_SC_GETLIST		= 0x02002021,
+	SPGM_CHAR_SC_CREATE			= 0x02002022,
+	SPGM_CHAR_SC_DELETE			= 0x02002023,
+	SPGM_CHAR_SC_CHECK_CHARNAME	= 0x02002024,
+	//SPGM_CHAR_SC_CHARINFO		= 0x02002025,
+	//SPGM_CHAR_SC_ACTION		= 0x02002026,
+
+	SPGM_REQ_CONNCET_TRY		= 0x02003010,
+
+
+
+	SPGM_GAMESERVER_CONNECT_REQ	= 0x02004001,
+	SPGM_CHANNEL_LIST_REQ		= 0x02004002,
+	SPGM_SERVER_BACK			= 0x02004003,
+	SPGM_CHAR_MENU_SELECT		= 0x02004010,
+	SPGM_CHAR_MENU_CREATE		= 0x02004011,
+	SPGM_CHAR_MENU_DELETE		= 0x02004012,
+	SPGM_CHAR_BACK				= 0x02004013,
+
+	SPGM_CHAR_CREATE_BACK			= 0x02004030,
+	SPGM_CHAR_CREATE_NAME_CHECK_REQ	= 0x02004031,
+	SPGM_CHAR_CREATE_REQ			= 0x02004032,
+
+
+
+
+
+
+
+
+
+
+	SPGM_SUG_LOGGIN_END			= 0x02999999, 
+
+
+	//SUG Zone
+
+	SPGM_SUG_ZONE_BEGIN			= 0x03000000, 
+
+	//SPGM_PLAYER_ENTER			= 0x03002010,
+	//SPGM_PLAYER_ENTER_EX		= 0x03002011,
+	//SPGM_PLAYER_LEAVE			= 0x03002020,
+	//SPGM_PLAYER_MOVE			= 0x03002030,
+
+	SPGM_GOB_ENTER				= 0x03003010,
+	SPGM_GOB_ENTER_EX			= 0x03003011,
+	SPGM_GOB_LEAVE				= 0x03003020,
+	SPGM_GOB_MOVE				= 0x03003030,
+
+	SPGM_MESSAGE_STRING			= 0x03004010,
+	SPGM_EXIT_ZONE				= 0x03004020,
+	SPGM_EXIT_STAGE_CHANGE		= 0x03004030,			//[2005/5/30] º¯È­·Î ¹Ù²î´Â °æ¿ì
+
+
+	SPGM_WORLD_SC_LEAVE			= 0x03005030, 
+	SPGM_CHANNEL_CHANGE			= 0x03006010,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	SPGM_SUG_ZONE_END			= 0x03999999, 
+
+
+	//SUG Load
+
+	SPGM_SUG_LOAD_BEGIN			= 0x04000000, 
+	SPGM_SUG_LOAD_SET_STAGE		= 0x04000010,
+	SPGM_SUG_LOAD_SET_GROUP		= 0x04000020,
+	SPGM_SUG_LOAD_END			= 0x04499999,
+
+
+	//SUG Common
+	SPGM_SUG_COMMON_BEGIN		= 0x04500000, 
+	SPGM_SUG_SETBGM				= 0x04500001,
+
+
+
+
+
+	SPGM_SUG_COMMON_END			= 0x04999999, 
+
+
+	// GameObject ¿¡ Á÷Á¢ Àü´ÞµÇ´Â ¸Þ½ÃÁö
+	SPGM_GOBMESSAGE_BEGIN		= 0x05000000, 
+
+
+
+
+
+	SPGM_GETGOBCOORD			= 0x05002010,
+	SPGM_GETPOSX				= 0x05002020,
+	SPGM_GETPOSY				= 0x05002030,
+	SPGM_GETFACING				= 0x05002040,
+	SPGM_GETSTANDLAYER			= 0x05002050,
+	SPGM_GETNETTICK				= 0x05002060,
+	SPGM_GETSPEED				= 0x05002070,
+	SPGM_GETMOTION				= 0x05002080,
+	SPGM_GETACTION				= 0x05002090,
+	SPGM_GETGOBNAME				= 0x05002100,
+
+
+
+
+
+
+
+
+
+
+
+
+	SPGM_SETPOSX				= 0x05003020,
+	SPGM_SETPOSY				= 0x05003030,
+	SPGM_SETFACING				= 0x05003040,
+	SPGM_SETSTANDLAYER			= 0x05003050,
+	SPGM_SETNETTICK				= 0x05003060,
+	SPGM_SETSPEED				= 0x05003070,
+	SPGM_SETMOTION				= 0x05003080,
+	SPGM_SETACTION				= 0x05003090,									
+
+
+
+
+	SPGM_SET_SC_DAMAGE_FX		= 0x05005010,	
+	SPGM_SET_SC_LPPOSITION		= 0x05005011,
+	SPGM_SET_LEVEL_UP_FX		= 0x05005012,
+	SPGM_SET_FX_GROUP			= 0x05005013,	
+
+
+
+
+
+
+	// Skill
+	SPGM_SET_SKILL_LIST			= 0x05006001,
+	SPGM_SET_SKILL_USING		= 0x05006002,
+
+	SPGM_SET_EFFECT_ACTIVITY	= 0x05006101,
+	SPGM_SET_EFFECT_DELETE		= 0x05006102,
+
+
+	SPGM_SET_SKILL_LVUP			= 0x05006501,	// AJJIYA [7/14/2005]
+	SPGM_GET_SKILL_LVUP			= 0x05006551,	// AJJIYA [7/14/2005]
+
+
+
+
+
+	SPGM_GETMODEL				= 0x05008010, //  [10/XX/2004]
+	SPGM_GETVELOSITY			= 0x05008011,
+
+
+
+	SPGM_ITEM_MSG_BEGIN			= 0x05100000,
+	// -- Item
+	SPGM_ITEM_SC_CONTAINER_INFO = 0x05100001,
+	SPGM_ITEM_SC_CONTAINER_INFOS= 0x05100002,	
+	SPGM_ITEM_SC_CHANGE_SLOT	= 0x05100003,
+	SPGM_ITEM_SC_TRASH			= 0x05100004,
+	SPGM_ITEM_SC_ALARM			= 0x05100005,
+
+
+
+
+
+
+
+
+	//SPGM_ITEM_CLICK_GRID		= 0x05100006,
+	SPGM_ITEM_GRID_CLICK_DOWN	= 0x05100006,	//[2005/7/7]
+	SPGM_ITEM_GRID_CLICK_UP		= 0x05100007,
+	SPGM_ITEM_CS_TRASH			= 0x05100008,	
+
+	SPGM_ITEM_RCLICK_GRID		= 0x05100009,	//[2005/5/23] ¾ÆÀÌÅÛ »ç¿ëÀ» À§ÇÑ ¿À¸¥ÂÊ Å¬¸¯
+	SPGM_ITEM_CURSOR_MOVE		= 0x05100010,	//[2005/7/7]
+
+
+
+	SPGM_ITEM_CLICK_EQUIP		= 0x05100011,
+	SPGM_ITEM_CLICK_CONSUME		= 0x05100012,
+	SPGM_ITEM_CLICK_ETC			= 0x05100013,
+	SPGM_ITEM_CLICK_EVENT		= 0x05100014,
+	SPGM_ITEM_CLICK_PET			= 0x05100015,
+	SPGM_ITEM_CLICK_HOUSING		= 0x05100016,
+	SPGM_ITEM_REFRESH_GRID		= 0x05100017,
+
+
+
+
+	// -- equip
+	//SPGM_EQUIP_CLICK_GRID			= 0x05100020,
+	SPGM_EQUIP_GRID_CLICK_DOWN		= 0x05100020,
+	SPGM_EQUIP_GRID_CLICK_UP		= 0x05100021,
+	SPGM_EQUIP_GRID_CLICK_MOVE		= 0x05100022,
+	SPGM_EQUIP_CLICK_BATTLE			= 0x05100023,
+	SPGM_EQUIP_CLICK_FASHION		= 0x05100024,
+	SPGM_EQUIP_CLICK_PET			= 0x05100025,	
+	//SPGM_EQUIP_CLICK_WEAPON1		= 0x05100025,
+	SPGM_EQUIP_WEAPON1_CLICK_DOWN	= 0x05100026,
+	SPGM_EQUIP_WEAPON1_CLICK_UP		= 0x05100027,
+	SPGM_EQUIP_WEAPON1_CLICK_MOVE	= 0x05100028,
+	//SPGM_EQUIP_CLICK_WEAPON2		= 0x05100026,
+	SPGM_EQUIP_WEAPON2_CLICK_DOWN	= 0x05100029,
+	SPGM_EQUIP_WEAPON2_CLICK_UP		= 0x05100030,
+	SPGM_EQUIP_WEAPON2_CLICK_MOVE	= 0x05100031,
+	SPGM_EQUIP_REFRESH_GRID			= 0x05100032,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	SPGM_INVEN_RECOVER_ICON			= 0x05100039,		//[2005/7/8]
+
+
+
+
+	SPGM_EQUIP_DEFAULT_CHANGE	= 0x05100040,
+	SPGM_EQUIP_CHANGE			= 0x05100041,
+	SPGM_EQUIP_UNLOAD			= 0x05100042,
+
+	SPGM_ITEM_SC_TOGGLE_USE_WEAPON_SET	= 0x05100050,	
+	SPGM_ITEM_SC_USE_WEAPON_SET			= 0x05100051,
+	SPGM_ITEM_SC_USE_WEAPON_CHANGE		= 0x05100052,	
+
+	SPGM_ITEM_MSG_END			= 0x05199999,
+
+	SPGM_ITEM_SC_FIGURE_INFOS	= 0x05200000,		// Broadcast
+	SPGM_ITEM_SC_FIGURE_ON		= 0x05200001,
+	SPGM_ITEM_SC_FIGURE_OFF		= 0x05200002,
+
+	SPGM_COMMAND_ACTION			 = 0x05300000,
+	SPGM_COMMAND_ACTION_COMPLETE = 0x05300001,
+
+	// Stat
+	SPGM_STAT_MSG_BEGIN			= 0x05400000,
+
+	SPGM_CHAR_SC_CHARINFO		= 0x05400001,
+	SPGM_STAT_SC_CHANGE			= 0x05400002,
+	SPGM_STAT_SC_CHANGE_EX		= 0x05400003,
+	SPGM_STAT_SC_LEVEL_UP		= 0x05400004,
+
+
+	SPGM_SET_SC_CHARINFO		= 0x05400010,	
+	SPGM_SET_SC_MONSTERINFO		= 0x05400011,	
+	SPGM_SET_SC_STATUSINFO		= 0x05400012,
+
+
+
+
+
+
+
+
+
+	SPGM_STAT_MSG_END			= 0x05499999,
+
+	SPGM_STAT_LOOTING_BEGIN				= 0x05500000,
+	SPGM_STAT_CS_LOOTING_ITEM_GAIN		= 0x05500001,
+	SPGM_STAT_CS_LOOTING_ITEM_ALL_GAIN	= 0x05500002,
+	SPGM_STAT_SC_LOOTING_ITEM			= 0x05500003,
+	SPGM_STAT_LOOTING_EXIT				= 0x05500004,
+	SPGM_STAT_LOOTING_DELETE			= 0x05500005,
+	SPGM_STAT_LOOTING_END				= 0x05599999,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	SPGM_GOBMESSAGE_END			= 0x05999999, 	
+	//} //GameObject ¿¡ Á÷Á¢ Àü´ÞµÇ´Â ¸Þ½ÃÁö 
+
+
+	////[2005/4/21] -jinhee Event Message
+	SPGM_EVENT_MSG_BEGIN		= 0x06000000,
+	SPGM_EVENT_SC_INFO			= 0x06000001,		//ÀÌº¥Æ® Á¤º¸°¡ Insite µÈ °æ¿ì
+	SPGM_EVENT_SC_ENTER			= 0x06000002,		//ÇÃ·¹ÀÌ¾î°¡ ¹ß»ýÇÑ ÀÌº¥Æ®¿¡ ´ëÇÑ ÀÀ´ä
+	SPGM_EVENT_CS_STAGE_ENTER	= 0x06000003,		//¼­¹öÀÀ´äÈÄ Å¬¶óÀÌ¾ðÆ® ·ÎµùÀÌ ¿Ï·áµÈ ½ÃÁ¡¿¡¼­ ¼­¹ö·Î ·Îµù¿Ï·á ÀÀ´ä º¸³¿
+	SPGM_EVENT_MSG_END			= 0x06999999,
+
+
+
+
+
+
+
+} SPGM;
+
+
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//	Game Object Message Function Macro
+
+#define SPGMESSAGE_OBJ_FUNC SPGOBMessageMapFunc
+#define SPGMESSAGE_OBJ_MAP_DECLARE() \
+protected :\
+	virtual int SPGMESSAGE_OBJ_FUNC( SPGM Spgm, LPARAM lParam);
+
+#define SPGMESSAGE_OBJ_MAP_BEGIN( __class ) \
+	int __class::SPGMESSAGE_OBJ_FUNC( SPGM Spgm, LPARAM lParam) {
+
+#define SPGMESSAGE_OBJ_MAP_END( __baseclass ) \
+	return __baseclass::SPGMESSAGE_OBJ_FUNC( Spgm, lParam );\
+	}
+
+#define SPGMESSAGE_OBJ_MAP_END_BASE() \
+	return -1;\
+}
+
+#define SPGMESSAGE_OBJ_COMMAND( message, msg_func )		\
+	if ( Spgm == message )	{ return msg_func( lParam ); }
+#define SPGMESSAGE_OBJ_COMMAND_RANGE( message1, message2, msg_func )		\
+	if ( Spgm >= message1 && Spgm <= message2 )	{ return msg_func( Spgm, lParam ); }
+
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//	Game Object Manager Message Function Macro
+
+#define SPGMESSAGE_FUNC SPGOBManagerMessageMapFunc
+#define SPGMESSAGE_MAP_DECLARE() \
+protected :\
+	virtual int SPGMESSAGE_FUNC( SPGM Spgm, WPARAM wParam, LPARAM lparam);	
+
+#define SPGMESSAGE_MAP_BEGIN( __class ) \
+	int __class::SPGMESSAGE_FUNC( SPGM Spgm, WPARAM wParam, LPARAM lparam) {
+
+#define SPGMESSAGE_MAP_END_BASE() \
+	return -1;\
+	}
+
+#define SPGMESSAGE_MAP_END( __baseclass ) \
+	return __baseclass::SPGMESSAGE_FUNC( Spgm, wParam, lparam);\
+	}
+
+#define SPGMESSAGE_COMMAND( message, msg_func )		\
+	if ( Spgm == message )	{ return msg_func( wParam, lparam ); }
+
+
+enum FACING {	
+	FACING_LEFT,
+	FACING_RIGHT,		
+};
+
+
+enum CLIMB_STATE {			//[2005/2/23] - jinhee //ÀÌ ºÎºÐÀº »ç¿ë ¾ÈµÉ¼öµµ ÀÖÀ½
+	CLIMB_STATE_NONE,
+	CLIMB_STATE_UP,					/**< ¿Ã¶ó°¡´Â <br> */
+	CLIMB_STATE_STOP,				/**< ¿Ã¶ó°¡´Â À§Ä¡¿¡¼­ ÀÌµ¿¾ø´Â °æ¿ì <br> */
+	CLIMB_STATE_DOWN				/**< ³»·Á°¡´Â <br> */
+};
+
+
+enum CLIMB_KIND {					//[2005/2/24] - jinhee
+	CLIMB_KIND_NONE,
+	CLIMB_KIND_LADDER,				/**< »ç´Ù¸® <br> */
+	CLIMB_KIND_ROPE					/**< ¹åÁÙ <br> */
+};
+

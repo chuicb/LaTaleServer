@@ -1,0 +1,72 @@
+// ServerMainThread.h   for MGMTServer
+#pragma once
+
+#include "Thread_Base.h"
+
+#include "SessionContext.h"
+#include "IOCPThread2.h"
+
+#include "ODBC4GameDB.h"
+#include "ODBC4AccountDB.h"
+
+class CServerMainThread : public CThread_Base
+{
+public:
+	CServerMainThread(void);
+	virtual ~CServerMainThread(void);
+
+	bool OnStartup();
+	bool OnCleanup();
+
+	bool Input(float fCurTime);
+	bool Update(float fCurTime);
+
+	bool ProcessMsg(CPacketMsg* pMsg);
+	void SendPacket2Server(UINT16 wServerID, CPacketComposer& packet);
+
+	void SetGameDB(CODBC4GameDB* pGameDB) { m_pGameDB = pGameDB;}
+	void SetUserDB(CODBC4UserDB* pUserDB) { m_pUserDB = pUserDB;}
+
+	CODBC4GameDB* GetGameDB() { return m_pGameDB;}
+	CODBC4UserDB* GetUserDB() { return m_pUserDB;}
+
+
+	void RegistFunction();
+
+	// GS --> RS : Register
+	DECLARE_PACKET_PROC(GR_REGISTER_SERVER);
+	DECLARE_PACKET_PROC(CHATROOM_GR_DEFINE);
+	//DECLARE_PACKET_PROC(CHATROOM_GR_CREATE);
+	DECLARE_PACKET_PROC(CHATROOM_GR_ROOMINFO_CHECK);
+	DECLARE_PACKET_PROC(CHATROOM_GR_MODIFY);
+	//DECLARE_PACKET_PROC(CHATROOM_GR_OUT);
+	DECLARE_PACKET_PROC(CHATROOM_GR_RESULT);
+	//DECLARE_PACKET_PROC(CHATROOM_GR_RESERVE);
+	DECLARE_PACKET_PROC(CHATROOM_GR_ROOM_REGISTER);
+	//DECLARE_PACKET_PROC(CHATROOM_GR_CHANGEMASTER);
+	//DECLARE_PACKET_PROC(CHATROOM_GR_FORCEOUT);
+	DECLARE_PACKET_PROC(CHATROOM_GR_ROOMINFO_UPDATE);
+
+	DECLARE_PACKET_PROC(CHATROOM_GR_PCINOUT);
+	DECLARE_PACKET_PROC(CHATROOM_GR_PCINFO_MODIFY);
+	//DECLARE_PACKET_PROC(CHATROOM_GR_INVITE);
+	//DECLARE_PACKET_PROC(CHATROOM_GR_OTHERPC_INFO);
+	DECLARE_PACKET_PROC(CHATROOM_GR_USER_REGISTER);
+
+	DECLARE_PACKET_PROC(CHATROOM_GR_ROOMLIST);
+	DECLARE_PACKET_PROC(CHATROOM_GR_USERLIST);
+
+	DECLARE_PACKET_PROC(CHATROOM_GR_OBJECT);
+	DECLARE_PACKET_PROC(CHATROOM_GR_DESTROY);
+	//DECLARE_PACKET_PROC(
+
+private:
+
+	typedef std::hash_map<DWORD,DWORD> hmPacketStat;
+	hmPacketStat m_hmPacketStat;
+
+	CODBC4GameDB*		m_pGameDB;
+	CODBC4UserDB*		m_pUserDB;
+
+
+};

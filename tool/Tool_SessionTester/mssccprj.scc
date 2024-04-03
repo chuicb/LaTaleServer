@@ -1,0 +1,9 @@
+SCC = This is a Source Code Control file
+
+[Tool_SessionTester.sln]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/tool/Tool_SessionTester", FWZAAAAA
+
+[Tool_SessionTester.vcproj]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/tool/Tool_SessionTester", FWZAAAAA

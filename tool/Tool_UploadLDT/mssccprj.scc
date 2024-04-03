@@ -1,0 +1,9 @@
+SCC = This is a Source Code Control file
+
+[Tool_UploadLDT.sln]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/tool/Tool_UploadLDT", UXZAAAAA
+
+[Tool_UploadLDT.vcproj]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/tool/Tool_UploadLDT", UXZAAAAA

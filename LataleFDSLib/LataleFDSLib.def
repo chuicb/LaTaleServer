@@ -1,0 +1,15 @@
+LIBRARY      LataleFDSLib
+
+DESCRIPTION  'Fatigue Degree System Library for Latale'
+
+EXPORTS
+			FDS_Online	@1
+			FDS_Offline	@2
+
+			FDS_QueryState	@3
+
+			FDS_Init	@4
+			FDS_Exit	@5
+
+			
+			

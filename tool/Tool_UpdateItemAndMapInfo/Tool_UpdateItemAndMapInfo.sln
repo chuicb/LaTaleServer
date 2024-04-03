@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Tool_UpdateItemAndMapInfo", "Tool_UpdateItemAndMapInfo.vcproj", "{C8F0FA5B-6523-447D-98BF-E20ACE680C21}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SourceCodeControl) = preSolution
+		SccNumberOfProjects = 2
+		SccProjectName0 = \u0022$/LataleServer/LataleServer/tool/Tool_UpdateItemAndMapInfo\u0022,\u0020BKMAAAAA
+		SccLocalPath0 = .
+		SccProvider0 = MSSCCI:Microsoft\u0020Visual\u0020SourceSafe
+		CanCheckoutShared = false
+		SolutionUniqueID = {3A9F7B59-01DB-4C34-9982-F39A0B13DF08}
+		SccProjectUniqueName1 = Tool_UpdateItemAndMapInfo.vcproj
+		SccLocalPath1 = .
+		CanCheckoutShared = false
+	EndGlobalSection
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{C8F0FA5B-6523-447D-98BF-E20ACE680C21}.Debug.ActiveCfg = Debug|Win32
+		{C8F0FA5B-6523-447D-98BF-E20ACE680C21}.Debug.Build.0 = Debug|Win32
+		{C8F0FA5B-6523-447D-98BF-E20ACE680C21}.Release.ActiveCfg = Release|Win32
+		{C8F0FA5B-6523-447D-98BF-E20ACE680C21}.Release.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

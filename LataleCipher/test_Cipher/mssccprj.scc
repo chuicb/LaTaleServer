@@ -1,0 +1,5 @@
+SCC = This is a Source Code Control file
+
+[test_Cipher.vcproj]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/LataleCipher/test_Cipher", FWXAAAAA

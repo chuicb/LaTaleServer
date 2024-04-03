@@ -1,0 +1,9 @@
+SCC = This is a Source Code Control file
+
+[test_DlgBoxInConsole.sln]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/test/TEST_DLGBOXINCONSOLE", OPZAAAAA
+
+[test_DlgBoxInConsole.vcproj]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/test/TEST_DLGBOXINCONSOLE", OPZAAAAA

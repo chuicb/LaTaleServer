@@ -1,0 +1,244 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#include ""res\\Tool_Notice.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""     // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\Tool_Notice.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 235, 55
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About Tool_Notice"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "Tool_Notice Version 1.0",IDC_STATIC,40,10,119,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2007",IDC_STATIC,40,25,119,8
+    DEFPUSHBUTTON   "OK",IDOK,178,7,50,16,WS_GROUP
+END
+
+IDD_TOOL_NOTICE_DIALOG DIALOGEX 0, 0, 661, 381
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "Tool_Notice"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    PUSHBUTTON      "Connect",IDC_CONNECT_TO_SELECTED_IDC,7,330,50,14
+    PUSHBUTTON      "Disconnect",IDC_DISCONNECT_FROM_SELECTED_IDC,60,330,50,14
+    PUSHBUTTON      "SelectAll",IDC_SELECT_ALL,113,330,50,14
+    PUSHBUTTON      "UnselectAll",IDC_UNSELECT_ALL,166,330,50,14
+    PUSHBUTTON      "Edit",IDC_IDC_LIST_EDIT,7,360,50,14
+    PUSHBUTTON      "GetWorldList",IDC_GET_WORLDLIST,61,360,50,14
+    CONTROL         "Immediately",IDC_RESERVATION_IMMEDIATELY,"Button",BS_AUTORADIOBUTTON | WS_GROUP,237,22,55,10
+    CONTROL         "Reserved",IDC_RESERVATION_RESERVED,"Button",BS_AUTORADIOBUTTON,237,36,47,10
+    EDITTEXT        IDC_TIME_T1,323,34,40,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_MSG_OPTION,288,93,110,86,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_TIME_T2,486,93,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_MESSAGE,247,114,351,32,ES_AUTOHSCROLL
+    PUSHBUTTON      "Add",IDC_MSG_ADD,604,114,31,14
+    LISTBOX         IDC_MSG_LIST1,247,158,173,139,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_HSCROLL
+    PUSHBUTTON      "UP",IDC_MSG_UP,427,166,31,14
+    PUSHBUTTON      "Down",IDC_MSG_DOWN,427,186,31,14
+    PUSHBUTTON      "Delete",IDC_MSG_DELETE,427,206,31,14
+    EDITTEXT        IDC_REPEAT_TIMES,270,317,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_TIME_T3,374,317,40,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Start",IDC_NOTICE_START,592,20,50,14
+    PUSHBUTTON      "Stop",IDC_NOTICE_STOP,592,39,50,14
+    DEFPUSHBUTTON   "&Close",IDOK,604,358,50,16
+    CONTROL         "",IDC_FRAME,"Static",SS_BLACKFRAME | NOT WS_VISIBLE,7,7,208,318
+    GROUPBOX        " Reservation ",IDC_STATIC,225,7,429,58
+    LTEXT           "Minutes",IDC_STATIC,368,36,26,8
+    LTEXT           "After",IDC_STATIC,300,36,18,8
+    GROUPBOX        " Notice Message ",IDC_STATIC,226,73,428,277
+    GROUPBOX        " Repeat ",IDC_STATIC,248,303,389,36
+    LTEXT           "Times",IDC_STATIC,316,320,19,8
+    LTEXT           "Minutes",IDC_STATIC,415,319,26,8
+    LTEXT           "After",IDC_STATIC,348,319,18,8
+    LTEXT           "Option : ",IDC_STATIC,254,94,29,8
+    LTEXT           "DisplayTime : ",IDC_STATIC,438,96,45,8
+    LTEXT           "Seconds",IDC_STATIC,529,96,28,8
+    LTEXT           "Messages",IDC_STATIC,247,147,32,8
+    EDITTEXT        IDC_RESERVATION_COUNTING,513,34,40,14,ES_AUTOHSCROLL | ES_READONLY | NOT WS_TABSTOP
+    LTEXT           "Sec",IDC_STATIC,556,37,12,8
+    CONTROL         "",IDC_PROGRESS_RESERVED,"msctls_progress32",WS_BORDER,409,34,100,14
+    CONTROL         "",IDC_PROGRESS_REPEAT_PERIOD,"msctls_progress32",WS_BORDER,459,316,100,14
+    LISTBOX         IDC_MSG_LIST2,465,157,172,139,LBS_SORT | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_HSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_REPEATWAIT_COUNTING,563,316,40,14,ES_AUTOHSCROLL | ES_READONLY | NOT WS_TABSTOP
+    LTEXT           "Sec",IDC_STATIC,606,319,12,8
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904e4"
+        BEGIN
+            VALUE "CompanyName", "TODO: <Company name>"
+            VALUE "FileDescription", "TODO: <File description>"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "Tool_Notice.exe"
+            VALUE "LegalCopyright", "TODO: (c) <Company name>.  All rights reserved."
+            VALUE "OriginalFilename", "Tool_Notice.exe"
+            VALUE "ProductName", "TODO: <Product name>"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1252
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 48
+    END
+
+    IDD_TOOL_NOTICE_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 654
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 374
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_FLAGS               BITMAP                  "res\\falgs.bmp"
+IDB_I_W_C               BITMAP                  "res\\bitmap2.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_ABOUTBOX            "&About Tool_Notice..."
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE 18, 1
+#pragma code_page(949)
+#include "res\Tool_Notice.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"     // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LataleToolServer", "LataleToolServer\LataleToolServer.vcproj", "{311B5A37-0F31-488F-9D4E-D9E56F886507}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+		Release_AtzChecker_ON = Release_AtzChecker_ON
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{311B5A37-0F31-488F-9D4E-D9E56F886507}.Debug.ActiveCfg = Debug|Win32
+		{311B5A37-0F31-488F-9D4E-D9E56F886507}.Debug.Build.0 = Debug|Win32
+		{311B5A37-0F31-488F-9D4E-D9E56F886507}.Release.ActiveCfg = Release|Win32
+		{311B5A37-0F31-488F-9D4E-D9E56F886507}.Release.Build.0 = Release|Win32
+		{311B5A37-0F31-488F-9D4E-D9E56F886507}.Release_AtzChecker_ON.ActiveCfg = Release_AtzChecker_ON|Win32
+		{311B5A37-0F31-488F-9D4E-D9E56F886507}.Release_AtzChecker_ON.Build.0 = Release_AtzChecker_ON|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

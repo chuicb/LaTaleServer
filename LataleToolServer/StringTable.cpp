@@ -1,0 +1,42 @@
+#include "StdAfx.h"
+#include "StringTable.h"
+
+
+// version information
+TCHAR* STRING_VERSION = "Ver 0.9.1";
+TCHAR* STRING_COPYRIGHT = "Copyrihgt (C) 2004-2005 ABIO STDIO. All rights reserved.";
+TCHAR* STRING_AUTHORS = "HunOk Shim,DH Park";
+
+// server information
+TCHAR* STRING_SERVERNAME = "LataleToolServer";
+
+// Configuration File 
+TCHAR* STRING_INI_FILE = "configure.ini";
+TCHAR* STRING_ENTRY_IP = "ip";
+TCHAR* STRING_ENTRY_PORT = "port";
+TCHAR* STRING_ENTRY_WORLDID = "WorldID";
+TCHAR* STRING_ENTRY_SERVERID = "ServerID";
+TCHAR* STRING_ENTRY_TRACELEVEL = "TraceLevel";
+TCHAR* STRING_ENTRY_RESOURCEDIR = "ResourceDir";
+TCHAR* STRING_ENTRY_WORKERTHREADCOUNT	= "WorkerThreadCount";
+
+TCHAR* STRING_SECTION_KEEPALIVE = "KeepAlive";
+TCHAR* STRING_ENTRY_KEEPALIVE_MODE = "Mode";
+TCHAR* STRING_ENTRY_KEEPALIVE_TIMEOUT = "Timeout";
+
+
+TCHAR* STRING_SECTION_DB = "DB";
+TCHAR* STRING_ENTRY_ACCOUNTDB_DSN = "AccountDBDSN";
+TCHAR* STRING_ENTRY_ACCOUNTDB_ID = "AccountDBID";
+TCHAR* STRING_ENTRY_ACCOUNTDB_PW = "AccountDBPW";
+TCHAR* STRING_ENTRY_GAMEDB_DSN = "GameDBDSN";
+TCHAR* STRING_ENTRY_GAMEDB_ID = "GameDBID";
+TCHAR* STRING_ENTRY_GAMEDB_PW = "GameDBPW";
+
+// Application
+TCHAR* STRING_DELIMITER1 = "===========================================================================\n";
+
+TCHAR* STRING_OK = "[OK]\n";
+TCHAR* STRING_FAILED = "[FAILED]\n";
+TCHAR* STRING_ENDL = "\n";
+

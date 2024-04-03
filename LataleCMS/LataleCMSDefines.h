@@ -1,0 +1,4 @@
+// LataleCMSDefines.h
+
+#pragma once
+

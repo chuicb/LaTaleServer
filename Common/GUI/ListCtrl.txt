@@ -1,0 +1,53 @@
+
+BOOL Ctest_ListViewView::PreCreateWindow(CREATESTRUCT& cs)
+{
+	cs.style |= /*LVS_OWNERDRAWFIXED | */LVS_REPORT;
+	return CListView::PreCreateWindow(cs);
+}
+
+void Ctest_ListViewView::OnInitialUpdate()
+{
+	CListView::OnInitialUpdate();
+
+
+	CListCtrl& ctrlList = GetListCtrl();
+	ctrlList.SetExtendedStyle(LVS_EX_FULLROWSELECT | LVS_EX_HEADERDRAGDROP /*| LVS_EX_LABELTIP*/);
+
+
+	CString    str;
+
+	static const struct
+	{
+		TCHAR* szHeader;
+		int  nFormat;
+		int  nWidth;
+	} colData[] = {{"Col1",		LVCFMT_CENTER,  100},
+	{"Col2",	LVCFMT_CENTER, 100},
+	{"Col3",	LVCFMT_CENTER, 100},
+	{"Col4",    LVCFMT_CENTER,  100}};
+
+	const int nColCount = sizeof colData / sizeof colData[0];
+
+	for (int nColumn = 0; nColumn < nColCount; nColumn++)
+	{
+		ctrlList.InsertColumn(nColumn, colData[nColumn].szHeader, colData[nColumn].nFormat,colData[nColumn].nWidth);
+	}
+
+	TCHAR szName[100];
+
+	// fill rows of listview control
+	for(int nIndex = 0; nIndex <= 10 ; nIndex++)
+	{
+		_stprintf(szName,"%d",nIndex);
+
+		int nItem = 0;
+		int nItemInserted = ctrlList.InsertItem(LVIF_IMAGE | LVIF_PARAM | LVIF_TEXT, nIndex, szName,
+			INDEXTOSTATEIMAGEMASK(1), LVIS_STATEIMAGEMASK, nItem+1,	NULL);
+
+		for (int nColumn = 1; nColumn < nColCount; nColumn++)
+		{
+			ctrlList.SetItem(nItemInserted, nColumn, LVIF_IMAGE | LVIF_TEXT, szName, nItem+1, 0, 0, 0);
+		}
+	}
+
+}

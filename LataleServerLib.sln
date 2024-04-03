@@ -1,0 +1,64 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ServerBase", "ServerBase\ServerBase.vcproj", "{934AB27A-3C82-44F6-ACC9-40AFDE4F608E}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ServerCore", "ServerCore\ServerCore.vcproj", "{D156CF76-20F4-4538-A401-2E0837E56D47}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MonsterAPI", "MonsterAPI\MonsterAPI.vcproj", "{6798ABAC-E121-4C98-832A-EE3C90711878}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "OSPAPI", "OSPAPI\OSPAPI.vcproj", "{24D364EB-C705-446B-BDAE-A36CDCE438B6}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LataleAtzChecker", "LataleAtzChecker\LataleAtzChecker.vcproj", "{44567E3C-BDAE-40C1-8DAC-2096727F127D}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+		Release_AtzChecker_ON = Release_AtzChecker_ON
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{934AB27A-3C82-44F6-ACC9-40AFDE4F608E}.Debug.ActiveCfg = Debug|Win32
+		{934AB27A-3C82-44F6-ACC9-40AFDE4F608E}.Debug.Build.0 = Debug|Win32
+		{934AB27A-3C82-44F6-ACC9-40AFDE4F608E}.Release.ActiveCfg = Release|Win32
+		{934AB27A-3C82-44F6-ACC9-40AFDE4F608E}.Release.Build.0 = Release|Win32
+		{934AB27A-3C82-44F6-ACC9-40AFDE4F608E}.Release_AtzChecker_ON.ActiveCfg = Release|Win32
+		{934AB27A-3C82-44F6-ACC9-40AFDE4F608E}.Release_AtzChecker_ON.Build.0 = Release|Win32
+		{D156CF76-20F4-4538-A401-2E0837E56D47}.Debug.ActiveCfg = Debug|Win32
+		{D156CF76-20F4-4538-A401-2E0837E56D47}.Debug.Build.0 = Debug|Win32
+		{D156CF76-20F4-4538-A401-2E0837E56D47}.Release.ActiveCfg = Release|Win32
+		{D156CF76-20F4-4538-A401-2E0837E56D47}.Release.Build.0 = Release|Win32
+		{D156CF76-20F4-4538-A401-2E0837E56D47}.Release_AtzChecker_ON.ActiveCfg = Release|Win32
+		{D156CF76-20F4-4538-A401-2E0837E56D47}.Release_AtzChecker_ON.Build.0 = Release|Win32
+		{6798ABAC-E121-4C98-832A-EE3C90711878}.Debug.ActiveCfg = Debug|Win32
+		{6798ABAC-E121-4C98-832A-EE3C90711878}.Debug.Build.0 = Debug|Win32
+		{6798ABAC-E121-4C98-832A-EE3C90711878}.Release.ActiveCfg = Release|Win32
+		{6798ABAC-E121-4C98-832A-EE3C90711878}.Release.Build.0 = Release|Win32
+		{6798ABAC-E121-4C98-832A-EE3C90711878}.Release_AtzChecker_ON.ActiveCfg = Release|Win32
+		{6798ABAC-E121-4C98-832A-EE3C90711878}.Release_AtzChecker_ON.Build.0 = Release|Win32
+		{24D364EB-C705-446B-BDAE-A36CDCE438B6}.Debug.ActiveCfg = Debug|Win32
+		{24D364EB-C705-446B-BDAE-A36CDCE438B6}.Debug.Build.0 = Debug|Win32
+		{24D364EB-C705-446B-BDAE-A36CDCE438B6}.Release.ActiveCfg = Release|Win32
+		{24D364EB-C705-446B-BDAE-A36CDCE438B6}.Release.Build.0 = Release|Win32
+		{24D364EB-C705-446B-BDAE-A36CDCE438B6}.Release_AtzChecker_ON.ActiveCfg = Release|Win32
+		{24D364EB-C705-446B-BDAE-A36CDCE438B6}.Release_AtzChecker_ON.Build.0 = Release|Win32
+		{44567E3C-BDAE-40C1-8DAC-2096727F127D}.Debug.ActiveCfg = Debug|Win32
+		{44567E3C-BDAE-40C1-8DAC-2096727F127D}.Debug.Build.0 = Debug|Win32
+		{44567E3C-BDAE-40C1-8DAC-2096727F127D}.Release.ActiveCfg = Release|Win32
+		{44567E3C-BDAE-40C1-8DAC-2096727F127D}.Release.Build.0 = Release|Win32
+		{44567E3C-BDAE-40C1-8DAC-2096727F127D}.Release_AtzChecker_ON.ActiveCfg = Release_AtzChecker_ON|Win32
+		{44567E3C-BDAE-40C1-8DAC-2096727F127D}.Release_AtzChecker_ON.Build.0 = Release_AtzChecker_ON|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

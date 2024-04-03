@@ -1,0 +1,135 @@
+<html>
+<head>
+<META HTTP-EQUIV="Content-Type" content="text/html; charset=gb2312">
+</head>
+<body>
+<pre>
+<table width=100% bgcolor=#CFCFE5><tr> <td> <font face=宋体 size=+3>
+生成日志
+</font></table><table width=* cellspacing=0 cellpadding=0><tr><td width=0 bgcolor=#EDEDF5>&nbsp;</td><td width=0 bgcolor=#FFFFFF>&nbsp;</td><td width=*><pre>
+<h3>------- 已启动生成: 项目: LataleAS，配置: Release|Win32 -------
+</h3>
+</pre></table><table width=100%% bgcolor=#DFDFE5><tr><td><font face=arial size=+2>
+命令行
+</font></table><table width=* cellspacing=0 cellpadding=0><tr><td width=0 bgcolor=#EDEDF5>&nbsp;</td><td width=0 bgcolor=#FFFFFF>&nbsp;</td><td width=*><pre>正在创建临时文件“d:\Chd-s1\Server\LataleAS\Release\RSP000001.rsp”，其内容为
+[
+/O2 /G7 /I "../include" /I "../src" /D "WIN32" /D "NDEBUG" /D "_LATALE_SERVER" /D "_CONSOLE" /D "_LATALE_AS" /D "_MBCS" /FD /EHsc /MD /Fo"Release/" /Fd"Release/vc70.pdb" /W4 /c /Wp64 /TP
+"\Chd-s1\Server\LataleMapLoader\LataleVersionDef.cpp"
+"\Chd-s1\Server\LataleMgmtServer\Connector4Server.cpp"
+"\Chd-s1\Server\LataleMgmtServer\ServerManager.cpp"
+"\Chd-s1\Server\LataleMgmtServer\ServerInfo.cpp"
+"\Chd-s1\Server\LataleMgmtServer\OnlineUserListManager.cpp"
+"\Chd-s1\Server\Common\OnlineUserInfo.cpp"
+".\ServerMainThread_User.cpp"
+".\ServerMainThread_Tool.cpp"
+".\ServerMainThread_Proc.cpp"
+".\ServerMainThread_Noti.cpp"
+".\ServerMainThread_FDS.cpp"
+".\ServerMainThread.cpp"
+".\LataleASWorkerThread.cpp"
+".\ODBCAuthDB.cpp"
+".\DBJobQueueThread_Proc.cpp"
+".\DBJobQueueThread.cpp"
+".\DBJobQueueEx.cpp"
+".\DBJobMsg.cpp"
+".\StringTable.cpp"
+".\stdafx.cpp"
+".\ServerLog.cpp"
+"\Chd-s1\Server\LataleFDSLib\LataleFDSLibUtil.cpp"
+".\LataleASServerApp.cpp"
+".\LataleAS.cpp"
+]
+正在创建命令行“cl.exe @"d:\Chd-s1\Server\LataleAS\Release\RSP000001.rsp" /nologo”
+正在创建临时文件“d:\Chd-s1\Server\LataleAS\Release\RSP000002.rsp”，其内容为
+[
+/OUT:"D:\CHD-S1\Bins/LataleAS.exe" /INCREMENTAL:NO /NOLOGO /LIBPATH:"../bin" /LIBPATH:"../lib" /DEBUG /PDB:"D:\CHD-S1\Bins/LataleAS.pdb" /SUBSYSTEM:CONSOLE ws2_32.lib ServerCore.lib ServerBase.lib OSPAPI.lib LataleAtzChecker.Lib MonsterAPI.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib "\Chd-s1\Server\bin\ServerCore.lib" "\Chd-s1\Server\bin\ServerBase.lib" "\Chd-s1\Server\bin\OSPAPI.lib" "\Chd-s1\Server\bin\LataleAtzChecker.lib" "\Chd-s1\Server\bin\MonsterAPI.lib"
+".\release\LataleAS.obj"
+".\release\LataleASServerApp.obj"
+".\release\LataleFDSLibUtil.obj"
+".\release\ServerLog.obj"
+".\release\stdafx.obj"
+".\release\StringTable.obj"
+".\release\DBJobMsg.obj"
+".\release\DBJobQueueEx.obj"
+".\release\DBJobQueueThread.obj"
+".\release\DBJobQueueThread_Proc.obj"
+".\release\ODBCAuthDB.obj"
+".\release\LataleASWorkerThread.obj"
+".\release\ServerMainThread.obj"
+".\release\ServerMainThread_FDS.obj"
+".\release\ServerMainThread_Noti.obj"
+".\release\ServerMainThread_Proc.obj"
+".\release\ServerMainThread_Tool.obj"
+".\release\ServerMainThread_User.obj"
+".\release\OnlineUserInfo.obj"
+".\release\OnlineUserListManager.obj"
+".\release\ServerInfo.obj"
+".\release\ServerManager.obj"
+".\release\Connector4Server.obj"
+".\release\LataleVersionDef.obj"
+]
+正在创建命令行“link.exe @"d:\Chd-s1\Server\LataleAS\Release\RSP000002.rsp"”
+</pre></table><table width=100%% bgcolor=#DFDFE5><tr><td><font face=arial size=+2>
+输出窗口
+</font></table><table width=* cellspacing=0 cellpadding=0><tr><td width=0 bgcolor=#EDEDF5>&nbsp;</td><td width=0 bgcolor=#FFFFFF>&nbsp;</td><td width=*><pre>正在编译...
+LataleVersionDef.cpp
+Connector4Server.cpp
+\CHD-S1\Server\LataleMgmtServer\Connector4Server.cpp(77) : warning C4065: switch 语句包含“default”但是未包含“case”标签
+\CHD-S1\Server\LataleMgmtServer\Connector4Server.cpp(70) : warning C4189: “pBuffer” : 局部变量已初始化但不引用
+ServerManager.cpp
+ServerInfo.cpp
+OnlineUserListManager.cpp
+OnlineUserInfo.cpp
+ServerMainThread_User.cpp
+ServerMainThread_Tool.cpp
+ServerMainThread_Proc.cpp
+ServerMainThread_Noti.cpp
+ServerMainThread_Noti.cpp(21) : warning C4189: “iOfflineTime” : 局部变量已初始化但不引用
+ServerMainThread_Noti.cpp(20) : warning C4189: “iOnlineTime” : 局部变量已初始化但不引用
+ServerMainThread_FDS.cpp
+ServerMainThread_FDS.cpp(198) : warning C4311: “reinterpret_cast” : 从“LPVOID”到“int”的指针截断
+ServerMainThread_FDS.cpp(249) : warning C4189: “iOfflineTime” : 局部变量已初始化但不引用
+ServerMainThread_FDS.cpp(248) : warning C4189: “iOnlineTime” : 局部变量已初始化但不引用
+ServerMainThread.cpp
+LataleASWorkerThread.cpp
+ODBCAuthDB.cpp
+DBJobQueueThread_Proc.cpp
+DBJobQueueThread.cpp
+DBJobQueueEx.cpp
+DBJobQueueEx.cpp(68) : warning C4127: 条件表达式是常数
+DBJobQueueEx.cpp(98) : warning C4127: 条件表达式是常数
+DBJobMsg.cpp
+StringTable.cpp
+stdafx.cpp
+正在生成代码...
+正在编译...
+ServerLog.cpp
+LataleFDSLibUtil.cpp
+\CHD-S1\Server\LataleFDSLib\LataleFDSLibUtil.cpp(29) : warning C4273: “FDS_Init” : dll 链接不一致
+\CHD-S1\Server\LataleFDSLib\LataleFDSLibUtil.cpp(75) : warning C4273: “FDS_Online” : dll 链接不一致
+\CHD-S1\Server\LataleFDSLib\LataleFDSLibUtil.cpp(81) : warning C4273: “FDS_Offline” : dll 链接不一致
+\CHD-S1\Server\LataleFDSLib\LataleFDSLibUtil.cpp(87) : warning C4273: “FDS_QueryState” : dll 链接不一致
+\CHD-S1\Server\LataleFDSLib\LataleFDSLibUtil.cpp(86) : warning C4100: “iOnlineTime” : 未引用的形参
+\CHD-S1\Server\LataleFDSLib\LataleFDSLibUtil.cpp(93) : warning C4273: “FDS_QueryStateEx” : dll 链接不一致
+\CHD-S1\Server\LataleFDSLib\LataleFDSLibUtil.cpp(99) : warning C4273: “FDS_Exit” : dll 链接不一致
+LataleASServerApp.cpp
+LataleAS.cpp
+正在生成代码...
+正在链接...
+ServerCore.lib(DebugPrint.obj) : warning LNK4218: 找到非本机模块；用 /LTCG 重新启动链接
+   正在创建库 D:\CHD-S1\Bins/LataleAS.lib 和对象 D:\CHD-S1\Bins/LataleAS.exp
+正在生成代码
+d:\vs2003\vc7\platformsdk\include\wspiapi.h(785) : warning C4706: 条件表达式内的赋值
+已完成代码的生成
+LataleASServerApp.obj : warning LNK4049: 已导入本地定义的符号 _FDS_Exit
+LataleASServerApp.obj : warning LNK4049: 已导入本地定义的符号 _FDS_Init
+ServerMainThread_FDS.obj : warning LNK4049: 已导入本地定义的符号 _FDS_Offline
+ServerMainThread_FDS.obj : warning LNK4049: 已导入本地定义的符号 _FDS_Online
+ServerMainThread_FDS.obj : warning LNK4049: 已导入本地定义的符号 _FDS_QueryStateEx
+ServerMainThread_User.obj : warning LNK4049: 已导入本地定义的符号 _FDS_QueryStateEx
+</pre></table><table width=100%% bgcolor=#DFDFE5><tr><td><font face=arial size=+2>
+结果
+</font></table><table width=* cellspacing=0 cellpadding=0><tr><td width=0 bgcolor=#EDEDF5>&nbsp;</td><td width=0 bgcolor=#FFFFFF>&nbsp;</td><td width=*><pre>
+生成日志保存在“file://d:\Chd-s1\Server\LataleAS\Release\BuildLog.htm”中
+LataleAS - 0 错误，24 警告</pre></table><table   width=100% height=20 bgcolor=#CFCFE5><tr><td><font face=宋体 size=+2>
+</font></table></body></html>

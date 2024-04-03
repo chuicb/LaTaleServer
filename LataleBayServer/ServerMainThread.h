@@ -1,0 +1,56 @@
+// ServerMainThread.h  
+#pragma once
+
+#include "Thread_Base.h"
+
+#include "SessionContext.h"
+#include "IOCPThread2.h"
+
+//#include "ODBC4GameDB.h"
+//#include "ODBC4AccountDB.h"
+
+class CServerMainThread : public CThread_Base
+{
+public:
+	CServerMainThread(void);
+	virtual ~CServerMainThread(void);
+
+	bool OnStartup();
+	bool OnCleanup();
+
+	bool Input(float fCurTime);
+	bool Update(float fCurTime);
+
+	bool ProcessMsg(CPacketMsg* pMsg);
+	void SendPacket2Server(UINT16 wServerID, CPacketComposer& packet);
+
+	void RegistFunction();
+
+	// GS --> BS : Register
+	DECLARE_PACKET_PROC(GB_REGISTER_SERVER);
+	DECLARE_PACKET_PROC(AUCTION_DS_START);
+	DECLARE_PACKET_PROC(AUCTION_DS_GET);
+	DECLARE_PACKET_PROC(AUCTION_GB_CREATE);
+	DECLARE_PACKET_PROC(AUCTION_GB_BLOCK_RELEASE);
+	DECLARE_PACKET_PROC(AUCTION_GB_SEARCH);
+	DECLARE_PACKET_PROC(AUCTION_GB_BID_REQ);
+	DECLARE_PACKET_PROC(AUCTION_GB_BID);
+	DECLARE_PACKET_PROC(AUCTION_GB_BUYOUT_REQ);
+	DECLARE_PACKET_PROC(AUCTION_GB_BUYOUT);
+	DECLARE_PACKET_PROC(AUCTION_GB_CANCEL);
+	DECLARE_PACKET_PROC(AUCTION_GB_INFO_4BIDDER);
+	DECLARE_PACKET_PROC(AUCTION_GB_INFO_4SELLER);
+	DECLARE_PACKET_PROC(AUCTION_DS_CANCEL);
+	DECLARE_PACKET_PROC(AUCTION_DS_FINISH_SELL);
+	DECLARE_PACKET_PROC(AUCTION_DS_FINISH_CANCEL);
+	DECLARE_PACKET_PROC(AUCTION_GB_SORTING);
+	DECLARE_PACKET_PROC(AUCTION_GB_GETNEXT);
+	DECLARE_PACKET_PROC(AUCTION_OS_ACCEPT);
+	DECLARE_PACKET_PROC(AUCTION_OS_CANCEL);
+	DECLARE_PACKET_PROC(AUCTION_GB_CACHE_CLEAR);
+
+private:
+
+	typedef std::hash_map<DWORD,DWORD> hmPacketStat;
+	hmPacketStat m_hmPacketStat;
+};

@@ -1,0 +1,9 @@
+SCC = This is a Source Code Control file
+
+[test_Ping.sln]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/test/test_Ping", ISZAAAAA
+
+[test_Ping.vcproj]
+SCC_Aux_Path = "\\belos\SourceSafeShare"
+SCC_Project_Name = "$/LataleServer/LataleServer/test/test_Ping", ISZAAAAA

@@ -1,0 +1,23 @@
+# Microsoft Developer Studio Project File - Database Project
+Begin DataProject = "tool_dbLatale"
+   MSDTVersion = "70"
+   DefDBRef = "ABIOTEST.dbLatale.userLatale"
+   SccProjectName = "SAK"
+   SccLocalPath = "SAK"
+   SccAuxPath = "SAK"
+   SccProvider = "SAK"
+   Begin DBRefFolder = "|데이터베이스 참조|b370c774d130bca0c774c2a40020cc38c870"
+      Begin DBRefNode = "ABIOTEST.dbLatale.userLatale"
+         ConnectStr = "Provider=SQLOLEDB.1;Persist Security Info=False;User ID=userLatale;Initial Catalog=dbLatale;Data Source=ABIOTEST;Use Procedure for Prepare=1;Auto Translate=True;Packet Size=4096;Workstation ID=SHIMHUNOK;Use Encryption for Data=False;Tag with column collation when possible=False"
+         Colorizer = 5
+      End
+   End
+   Begin Folder = "Change Scripts"
+   End
+   Begin Folder = "Create Scripts"
+   End
+   Begin Folder = "Queries"
+      Script = "spLogin.sql"
+      Script = "spSetPassport.sql"
+   End
+End

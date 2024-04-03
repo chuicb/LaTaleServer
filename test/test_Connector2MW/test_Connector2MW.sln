@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "test_Connector2MW", "test_Connector2MW.vcproj", "{D8EC08A4-9AEA-42D4-92EF-0E0E79E454CE}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SourceCodeControl) = preSolution
+		SccNumberOfProjects = 2
+		SccLocalPath0 = .
+		CanCheckoutShared = false
+		SolutionUniqueID = {7160C6FC-604A-4A70-8808-5AB8B95268CF}
+		SccProjectUniqueName1 = test_Connector2MW.vcproj
+		SccLocalPath1 = .
+		CanCheckoutShared = false
+	EndGlobalSection
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{D8EC08A4-9AEA-42D4-92EF-0E0E79E454CE}.Debug.ActiveCfg = Debug|Win32
+		{D8EC08A4-9AEA-42D4-92EF-0E0E79E454CE}.Debug.Build.0 = Debug|Win32
+		{D8EC08A4-9AEA-42D4-92EF-0E0E79E454CE}.Release.ActiveCfg = Release|Win32
+		{D8EC08A4-9AEA-42D4-92EF-0E0E79E454CE}.Release.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

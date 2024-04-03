@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LataleAS", "LataleAS.vcproj", "{375B4AB1-9C72-47C9-809F-55036E2CACEF}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+		Release_AtzChecker_ON = Release_AtzChecker_ON
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{375B4AB1-9C72-47C9-809F-55036E2CACEF}.Debug.ActiveCfg = Debug|Win32
+		{375B4AB1-9C72-47C9-809F-55036E2CACEF}.Debug.Build.0 = Debug|Win32
+		{375B4AB1-9C72-47C9-809F-55036E2CACEF}.Release.ActiveCfg = Release|Win32
+		{375B4AB1-9C72-47C9-809F-55036E2CACEF}.Release.Build.0 = Release|Win32
+		{375B4AB1-9C72-47C9-809F-55036E2CACEF}.Release_AtzChecker_ON.ActiveCfg = Release_AtzChecker_ON|Win32
+		{375B4AB1-9C72-47C9-809F-55036E2CACEF}.Release_AtzChecker_ON.Build.0 = Release_AtzChecker_ON|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal
